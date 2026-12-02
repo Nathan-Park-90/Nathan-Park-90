@@ -29,6 +29,16 @@
 
 Everything above with a live link is served from my home lab.
 
+**More I've built lately** (private or not launched yet; the full list is at [mammothcapital.site/projects](https://mammothcapital.site/projects)):
+
+- **Mammoth Desk**: market alerts, paper-trading bots that only run rules that passed a written test first, and an AI committee that reviews the day. Real-money trading is switched off.
+- **PAB workspace**: notes, Air Force memo-format minutes, contest judging from phones and a funds tracker for a base Parent Advisory Board, where I'm secretary.
+- **Spouses' club portal**: a website and members' portal for a base spouses' club, with a question log that keeps money decisions on the record (demo).
+- **Fill the Desk**: a phone-friendly planning brief for staffing a base Red Cross office with volunteers.
+- **Hanasuba English lessons**: an online school for one-on-one English lessons by video with a partner teacher (preview).
+- **Mammoth Photo**: a site for my photography business (in progress).
+- **Home lab tools**: a photo sorter that finds copies and blurry shots, SD-card intake with checksums, a mail hub, a day planner with one-tap sign-in, an audio studio, a kids' learning center, game streaming, and nightly security, backup and site checks.
+
 ## Now
 
 - Studying for AWS Solutions Architect Associate every night; CompTIA Network+, Security+ and Cloud+ next
