@@ -20,7 +20,7 @@
 |---------|------------|
 | [Park Family OS](https://mammothcapital.site/park-family-os) | Self-hosted platform my family uses daily: shared calendar, chores and meals, synced kiosks, home automation, and "Jake," a voice AI running on our own GPU. Case study. |
 | [Fortkeep](https://mammothcapital.site/fortkeep) | PCS toolkit for military families (beta): AI photo catalog, movers' inventory reader, delivery check-off and a claim that builds itself. Case study. |
-| [Family Studio](https://mammothcapital.site/studio) | ComfyUI turned into a kid-safe creative app: 23 one-tap recipes for pictures, videos, picture books and overnight movies, on one home GPU. Case study. |
+| [Family Studio](https://mammothcapital.site/studio) | ComfyUI turned into a kid-safe creative app: 87 one-tap tools for pictures, videos, picture books, overnight movies and simple video editing, on one home GPU. Case study. |
 | [BTC Oracle](https://oracle.mammothcapital.site) | AI-powered BTC directional engine with conviction scoring and an LLM-written thesis |
 | [Mammoth Academy](https://academy.mammothcapital.site) | Offline-first certification prep for web and Android (AWS, CompTIA, Scrum, sales) |
 | [Mammoth Pulse PRO](https://pulse.mammothcapital.site) | Multi-asset market pulse: fear & greed, funding, open interest, liquidations |
@@ -36,8 +36,8 @@ Everything above with a live link is served from my home lab.
 - **Spouses' club portal**: a website and members' portal for a base spouses' club, with a question log that keeps money decisions on the record (demo).
 - **Fill the Desk**: a phone-friendly planning brief for staffing a base Red Cross office with volunteers.
 - **Hanasuba English lessons**: an online school for one-on-one English lessons by video with a partner teacher (preview).
-- **Mammoth Photo**: a site for my photography business (in progress).
-- **Home lab tools**: a photo sorter that finds copies and blurry shots, SD-card intake with checksums, a mail hub, a day planner with one-tap sign-in, an audio studio, a kids' learning center, game streaming, and nightly security, backup and site checks.
+- **[Mammoth Photo](https://photos.mammothcapital.site)**: the site for my photography business, live since November.
+- **Home lab tools**: an audio studio (karaoke, DJ-blended mixes for every moment of the day), a mail hub sorted by a model at home that never sends or deletes, a self-hosted family photo archive with a photo sorter in front of it, SD-card intake with checksums, one family app with one-tap sign-in, an Android screen pet, a kids' learning center, game streaming, and nightly security scans, restore tests and site checks.
 
 ## Now
 
